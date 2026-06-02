@@ -9,6 +9,9 @@ app.use(cors());
 app.get('/', (req, res) => {
   res.send('API is running...');
 });
+app.get('/api/portfolio', (req, res) => {
+  res.json(personalData);
+});
 
 const personalData = {
   profile: "Entry-level data analyst...",
